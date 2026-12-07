@@ -1,0 +1,24 @@
+/* Reference samples: madebysydnee-template.png, 0-based pixel coordinates.
+   All supporting palette, type, depth and scale decisions live here. */
+@theme static {
+  --color-ink: #010101;   /* (53,106), headline */
+  --color-cream: #f9fcc7; /* (207,524), page field */
+  --color-lime: #d2fa31;  /* (914,120), diagonal accent */
+  --color-paper: #faf9f2;
+  --color-canvas: color-mix(in srgb, var(--color-cream) 18%, var(--color-paper));
+  --color-muted: #59594f;
+  --color-line: #b7b7a5;
+  --color-error: #912d25;
+  --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --font-body: 'Manrope Variable', Arial, sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --spacing-section: var(--space-section);
+  --radius-sm: 1px;
+  --radius-md: 3px;
+  --shadow-image: 0 3px 8px rgb(26 26 12 / 13%), 0 12px 24px -16px rgb(26 26 12 / 25%);
+}
+
+:root {
+  --space-section: clamp(4rem, 7.5vw, 8rem);
+  --gutter: clamp(1.25rem, 5vw, 5rem);
+}
