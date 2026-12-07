@@ -1,0 +1,6 @@
+---
+description: Read the MADEBYSYDNEE PromptOps requirements before working on the site.
+alwaysApply: true
+---
+
+Start with `promptops/README.md` for the read order and locked MVP stack. Apply `promptops/00-operating-contract.md` to every task. Before starting a phase, read its relevant numbered file(s) in numeric order. If requirements conflict, the lower-numbered file wins unless the owner explicitly changes the decision.

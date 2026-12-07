@@ -1,6 +1,8 @@
 # MADEBYSYDNEE — The Crown Series
 
-Responsive editorial site built with React, Vite, Tailwind CSS, and self-hosted Anton and Manrope. The headline, navigation, captions, and calls to action are live text.
+Start with the [Cursor PromptOps guide](promptops/README.md) for the phase order, operating contract, and locked MVP stack.
+
+The current site uses React, Vite, Tailwind CSS, and self-hosted Anton and Manrope. It has not yet been migrated to the required Next.js and Supabase stack. The headline, navigation, captions, and calls to action are live text.
 
 ## Run
 
