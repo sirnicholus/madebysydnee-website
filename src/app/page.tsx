@@ -11,7 +11,7 @@ export default function Home() {
     <EditorialHero />
     <StudioBand />
     <nav className="shell home-index" aria-label="Explore the studio">
-      <Link href="/services"><span className="eyebrow">01 / Services</span>The ritual index ↗</Link>
+      <Link href="/services"><span className="eyebrow">01 / Services</span>The styling index ↗</Link>
       <Link href="/work"><span className="eyebrow">02 / Work</span>Portrait studies ↗</Link>
       <Link href="/about"><span className="eyebrow">03 / About</span>Made by Sydnee ↗</Link>
     </nav>
