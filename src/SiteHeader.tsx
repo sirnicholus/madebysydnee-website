@@ -49,6 +49,6 @@ function HeaderMenu({ path }: { path: string | null }) {
     <nav ref={nav} className={`primary-nav ${open ? 'is-open' : ''}`} id="primary-nav" aria-label="Main navigation">
       {navigation.map(({ label, href }) => <Link key={href} href={href} aria-current={path === href ? 'page' : undefined} onClick={() => setOpen(false)}>{label}</Link>)}
     </nav>
-    <BookButton compact current={path === '/book'} />
+    <BookButton label="BOOK YOUR STYLE" compact current={path === '/book'} />
   </div></header>
 }
