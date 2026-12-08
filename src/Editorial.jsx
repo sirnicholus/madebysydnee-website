@@ -7,9 +7,9 @@ export function Wordmark() {
   return <Link className="wordmark" href="/" aria-label="Madebysydnee home">MADEBYSYDNEE<sup aria-hidden="true">™</sup></Link>
 }
 
-export function BookButton({ compact = false, current = false } = {}) {
+export function BookButton({ label = 'BOOK YOUR RITUAL', compact = false, current = false } = {}) {
   return <Link href="/book" className={`book-button ${compact ? 'compact' : ''}`} aria-current={current ? 'page' : undefined}>
-    BOOK YOUR RITUAL<Arrow />
+    {label}<Arrow />
   </Link>
 }
 
@@ -19,7 +19,7 @@ export function EditorialHero() {
       <div className="eyebrow hero-label"><span className="issue-tag">Vol. 01</span><span className="label-rule" />The crown series</div>
       <h1 id="headline"><span>FIX YOUR</span>{' '}<span className="crown-line">CROWN<CrownMark /></span></h1>
       <p className="hero-intro">Rooted in texture. Made for you. An independent hair studio celebrating the art of the crown.</p>
-      <BookButton />
+      <BookButton label="BOOK YOUR STYLE" />
     </div>
     <div className="portrait-layout">
       <div className="portrait-frame">
