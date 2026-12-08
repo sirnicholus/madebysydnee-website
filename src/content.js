@@ -1,19 +1,24 @@
 // Publish only supplied, approved services, quotes, and account URLs here.
 export const studio = {
+  about: 'An independent hair studio with a focus on texture and individuality. The Crown Series looks closer at the details that make a look your own.',
+  privacy: 'Your name, email, and message are saved by the studio to respond to your request. Please leave sensitive personal details out of your inquiry.',
+  /** @type {{title: string, summary?: string, metadata?: string[], cta?: string}[]} */
   services: [],
+  /** @type {{approved: boolean, text: string, attribution?: string} | null} */
   quote: null,
+  /** @type {{label: string, href: string}[]} */
   socialLinks: [],
-  legalLinks: [{ label: 'Inquiry privacy', href: '#privacy' }],
+  legalLinks: [{ label: 'Policies', href: '/policies' }, { label: 'Privacy', href: '/privacy' }],
 }
 
 export const navigation = [
-  { label: 'Home', id: 'home' },
-  { label: 'Services', id: 'services' },
-  { label: 'Gallery', id: 'gallery' },
-  { label: 'Studio', id: 'studio' },
+  { label: 'Home', href: '/' },
+  { label: 'About', href: '/about' },
+  { label: 'Services', href: '/services' },
+  { label: 'Work', href: '/work' },
 ]
 
-export const plates = [
+export const heroPhotos = [
   {
     src: '/images/crown-portrait.webp',
     alt: 'Portrait of a woman wearing long, dark locs with warm brown highlights and layered gold necklaces.',
@@ -31,3 +36,6 @@ export const plates = [
     height: 185,
   },
 ]
+
+// Add portfolio photos here without changing the two home portraits.
+export const plates = [...heroPhotos]

@@ -1,16 +1,19 @@
+'use client'
+
 import { useEffect, useRef, useState } from 'react'
+import Link from 'next/link'
 import { limits, validateInquiry } from '../shared/inquiry.js'
 import { Arrow } from './Marks.jsx'
 
-export function InquiryForm({ dialogRef }) {
+export function InquiryForm() {
   const [status, setStatus] = useState('idle')
   const [error, setError] = useState('')
   const id = useRef(null)
   const heading = useRef(null)
   const pending = useRef(false)
   useEffect(() => {
-    if (status === 'received' && dialogRef.current.open) heading.current.focus()
-  }, [status, dialogRef])
+    if (status === 'received') heading.current.focus()
+  }, [status])
 
   async function submit(event) {
     event.preventDefault()
@@ -42,18 +45,13 @@ export function InquiryForm({ dialogRef }) {
       setStatus('idle')
     } finally { pending.current = false }
   }
-  const reset = () => {
-    if (status === 'received') { setStatus('idle'); id.current = null }
-    setError('')
-  }
-  return <dialog ref={dialogRef} className="inquiry" aria-labelledby="inquiry-title" onClose={reset}>
-    <div className="inquiry-top"><span className="eyebrow">MBS / Booking desk</span><button type="button" className="close-button" aria-label="Close inquiry" onClick={() => dialogRef.current.close()}>×</button></div>
-    <h2 id="inquiry-title" ref={heading} tabIndex={-1}>{status === 'received' ? 'Inquiry received.' : 'Book your ritual'}</h2>
+  return <section className="inquiry" aria-labelledby="inquiry-title">
+    <h2 id="inquiry-title" ref={heading} tabIndex={-1}>{status === 'received' ? 'Inquiry received.' : 'Your inquiry'}</h2>
     <div role="status" aria-live="polite">
       {status === 'received' ? <p className="body-copy">Thank you. Your request is with the studio. This is an inquiry, not a confirmed appointment.</p> :
-        status === 'sending' ? 'Sending your inquiry…' : <p className="body-copy">Tell the studio what you have in mind. All fields are required.</p>}
+        status === 'sending' ? 'Sending your inquiry…' : null}
     </div>
-    {status === 'received' ? <button className="text-link inquiry-success" onClick={() => dialogRef.current.close()}>Back to the studio <Arrow /></button> :
+    {status === 'received' ? <Link className="text-link inquiry-success" href="/">Back to the studio <Arrow /></Link> :
       <form onSubmit={submit} onChange={() => { id.current = null; setError('') }}>
         <label>Your name<input name="name" autoComplete="name" required maxLength={limits.name} readOnly={status === 'sending'} /></label>
         <label>Email address<input name="email" type="email" autoComplete="email" required maxLength={limits.email} readOnly={status === 'sending'} /></label>
@@ -61,5 +59,5 @@ export function InquiryForm({ dialogRef }) {
         {error && <p role="alert">{error}</p>}
         <button type="submit" className="book-button" disabled={status === 'sending'}>Send inquiry <Arrow /></button>
       </form>}
-  </dialog>
+  </section>
 }

@@ -9,8 +9,8 @@
   --color-muted: #59594f;
   --color-line: #b7b7a5;
   --color-error: #912d25;
-  --font-display: 'Anton', Impact, 'Arial Narrow', sans-serif;
-  --font-body: 'Manrope Variable', Arial, sans-serif;
+  --font-display: var(--studio-display), Impact, 'Arial Narrow', sans-serif;
+  --font-body: var(--studio-body), Arial, sans-serif;
   --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
   --spacing-section: var(--space-section);
   --radius-sm: 1px;
