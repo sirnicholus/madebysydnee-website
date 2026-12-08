@@ -96,5 +96,6 @@ export function SiteFooter() {
     <nav aria-label="Footer navigation">{[...navigation, { label: 'Book', href: '/book' }, { label: 'Contact', href: '/contact' }].map(link => <Link key={link.href} href={link.href}>{link.label}</Link>)}</nav>
     {studio.socialLinks.length > 0 && <nav aria-label="Social profiles">{studio.socialLinks.map(link => <a key={link.href} href={link.href}>{link.label}</a>)}</nav>}
     <nav aria-label="Legal">{studio.legalLinks.map(link => <Link key={link.href} href={link.href}>{link.label}</Link>)}</nav>
+    <small className="w-full">© 2026 Nichwrites</small>
   </div></footer>
 }
