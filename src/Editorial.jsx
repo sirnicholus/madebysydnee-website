@@ -86,7 +86,7 @@ export function EditorialQuote({ quote }) {
 export function BookingCTA() {
   return <section className="booking-block shell" aria-labelledby="book-title">
     <div><p className="eyebrow">Booking / Inquiries</p><h2 id="book-title">YOUR NEXT STYLE</h2></div>
-    <BookButton />
+    <BookButton label="BOOK YOUR STYLE" />
   </section>
 }
 
