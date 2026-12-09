@@ -25,7 +25,7 @@ after(async () => {
 })
 
 const headings = {
-  '/': 'FIX YOUR CROWN', '/about': 'Made by Sydnee', '/services': 'The ritual index',
+  '/': 'FIX YOUR CROWN', '/about': 'Made by Sydnee', '/services': 'The style scrolls',
   '/work': 'Portrait studies', '/book': 'Book your ritual', '/contact': 'Contact the studio',
   '/policies': 'Studio policies', '/privacy': 'Inquiry privacy',
 }
