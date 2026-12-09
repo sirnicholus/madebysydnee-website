@@ -18,7 +18,7 @@ export function EditorialHero() {
     <div className="hero-copy">
       <div className="eyebrow hero-label"><span className="issue-tag">Vol. 01</span><span className="label-rule" />The crown series</div>
       <h1 id="headline"><span>FIX YOUR</span>{' '}<span className="crown-line">CROWN<CrownMark /></span></h1>
-      <p className="hero-intro">Rooted in texture. Made for you. An independent hair studio celebrating the art of the crown.</p>
+      <p className="hero-intro">Hands in rooted in culture. An independent hair studio celebrating the art of the crown. Styled for you.</p>
       <BookButton label="BOOK YOUR STYLE" />
     </div>
     <div className="portrait-layout">
