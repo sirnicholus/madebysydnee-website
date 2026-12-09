@@ -20,20 +20,20 @@ export const navigation = [
 
 export const heroPhotos = [
   {
-    src: '/images/crown-portrait.webp',
-    alt: 'Portrait of a woman wearing long, dark locs with warm brown highlights and layered gold necklaces.',
+    src: '/images/hero-sydnee.webp',
+    alt: 'Sydnee with shoulder-length dark curls against a pale cream backdrop.',
     title: 'The crown portrait',
     category: 'Portrait',
-    width: 308,
-    height: 316,
+    width: 806,
+    height: 796,
   },
   {
-    src: '/images/crown-detail.webp',
-    alt: 'Black-and-white detail of layered locs framing one eye and the cheek.',
+    src: '/images/hero-loc-detail.webp',
+    alt: 'Black-and-white close-up of a hand lifting thick locs to show the geometric parting at the crown.',
     title: 'A study in texture',
     category: 'Detail',
-    width: 170,
-    height: 185,
+    width: 459,
+    height: 459,
   },
 ]
 

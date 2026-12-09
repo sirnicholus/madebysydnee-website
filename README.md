@@ -30,7 +30,7 @@ On Vercel, use the **Next.js** preset and default build/output settings (remove 
 - **Add gallery photos:** put approved files in `public/images/` and add entries to `plates` in `src/content.js`. Each entry has `src` (e.g. `/images/style.webp`), `width`, `height`, `alt`, `title`, and `category`. `heroPhotos` controls the two homepage portraits separately.
 - **Booking:** `/book` links to the inquiry page until you set `NEXT_PUBLIC_BOOKING_URL` to an approved HTTPS provider and rebuild. No appointment is reserved by the inquiry form.
 - `src/Editorial.jsx` contains the shared editorial components. `src/SiteHeader.tsx` handles navigation and `src/InquiryForm.jsx` renders the form on `/contact`.
-- `npm run assets`: regenerate the two WebP plates from the supplied circular portrait. The inset is a separate monochrome detail crop of the same photograph. Replace with a second approved photograph here when available.
+- **Homepage photos:** `npm run assets -- "path/to/Sydnee.png" "path/to/loc-detail.png"` exports the warm color portrait and black-and-white inset to `public/images/`. The finished WebPs are included; no originals are needed to run the site. If you use different source dimensions, update `heroPhotos` to match the outputs. Without arguments, the script regenerates only the old stock references.
 
 ## Inquiries
 
