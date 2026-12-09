@@ -38,4 +38,21 @@ export const heroPhotos = [
 ]
 
 // Add portfolio photos here without changing the two home portraits.
-export const plates = [...heroPhotos]
+export const plates = [
+  {
+    src: '/images/work-loc-parting.webp',
+    alt: 'Dark locs lifted to reveal a row of neatly parted roots at the back of the head.',
+    title: 'The crown portrait',
+    category: 'Portrait',
+    width: 620,
+    height: 636,
+  },
+  {
+    src: '/images/work-auburn-loc-ponytail.webp',
+    alt: 'Side view of auburn locs gathered into a high ponytail, with geometric parts above the ear.',
+    title: 'A study in texture',
+    category: 'Detail',
+    width: 805,
+    height: 876,
+  },
+]
